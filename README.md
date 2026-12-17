@@ -1,31 +1,41 @@
-<div align="center">
+### 你好，我是 Pinees 🌲
 
+> 路漫漫其修远兮，吾将上下而求索。  
+> 偏爱把「约束」写进编译器和 CI，而不是写在没人看的口头约定里。
 
-
-## 💻 技术栈 (Capabilities)
-
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-## 📊 活跃指数 (Development Insights)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=RemotePinee&bg_color=000&color=fff&line=fff&point=fff&area=true&hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=RemotePinee&bg_color=fff&color=000&line=000&point=000&area=true&hide_border=true">
-  <img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=RemotePinee&bg_color=000&color=fff&line=fff&point=fff&area=true&hide_border=true">
-</picture>
+全栈与跨端独立开发者，日常主要写 **Go 后端**、**Android (Kotlin / Compose)**、**iOS (Swift 6 / SwiftUI)** 与 **React / TypeScript**。  
+关注系统边界、跨端契约一致性，以及 **AI 协作时代的工程治理**（用 AST 规则、依赖图检查与自动化闸门守住代码底线）。
 
 ---
 
-<br />
+### 公开项目
 
-<!-- 访客统计 (稳定计数版) -->
-<img src="https://img.shields.io/endpoint?url=https://hits.dwyl.com/RemotePinee/RemotePinee.json&color=000000&label=%E4%B8%BB%E9%A1%B5%E8%AE%BF%E5%AE%A2%E6%95%B0&style=flat-square&logo=github" />
+| 仓库 | 方向 | 技术栈 | 说明 |
+| :--- | :--- | :--- | :--- |
+| [**Starveil**](https://github.com/RemotePinee/Starveil) | 全栈流媒体系统（主力） | Kotlin · Swift 6 · Go · React | Android（18 模块）+ iOS（15 SwiftPM target）+ Go 独立后端 + Web/运营后台同仓契约架构，内置四端机器闸门与跨语言契约测试 |
+| [**Shi-Jian**](https://github.com/RemotePinee/Shi-Jian) | AI 餐饮灵感 App | Kotlin · Compose · Room | 轻量原生 Android 应用，适配多模型视觉与对话接口 |
+| [**ChatGPT2API**](https://github.com/RemotePinee/ChatGPT2API) | API 网关二开 | Python · FastAPI · TypeScript | 基于 `chatgpt2api` 的增强版本，补齐并发槽位调度、多存储后端与多架构 Docker 构建 |
+| [**WxLinkAI**](https://github.com/RemotePinee/WxLinkAI) | 机器人桥接服务 | Python · FastAPI · Android | 轻量 AI 对话与多模态工具路由服务，结合确定性规则快路径与模型调度 |
 
-<br />
-<br />
+> 历史项目：[**AudioVisual**](https://github.com/RemotePinee/AudioVisual)（3k★）已停止维护并归档。
 
-<i>“ 深夜的代码里，藏着对技术极致边界的追求。”</i>
+---
 
-</div>
+### 日常技术栈
+
+- **服务端与基础设施**：`Go` · `Python (FastAPI)` · `MySQL` · `Redis` · `Nginx` · `Docker`
+- **原生客户端**：`Kotlin` · `Jetpack Compose` · `Media3` · `Swift 6` · `SwiftUI` · `SwiftPM`
+- **Web 前端**：`TypeScript` · `React` · `Vite` · `Tailwind CSS`
+- **工程与质量**：`GitHub Actions` · 自定义 `Detekt` / `SwiftLint` / Go 静态闸门 · 跨端契约 Fixture
+
+---
+
+### 工程习惯
+
+- **机器闸门优先**：依赖方向、单文件规模、视觉令牌、并发零警告与安全基线尽量交给脚本和 CI 强制拦截，而不是靠人肉记忆。
+- **把边界写明白**：项目能做什么、不包含什么、有哪些已知阻塞项，直接摊在 README 里。
+- **克制复杂度**：能用单仓契约与简单拓扑跑稳的系统，绝不为了架构图好看强行堆概念。
+
+---
+
+*深夜的代码里，藏着对技术极致边界的追求。欢迎通过 Issue 交流技术与工程实践。*
